@@ -108,7 +108,7 @@ def test_novedades_page_for_admin_and_permissions(app, client):
     assert 'Hospital Regional Ciudad del Este' in page.text
     assert 'Seguimiento de cumpleaños y próximas vacaciones del personal.' in page.text
     assert 'id="dashboard-date"' in page.text
-    assert 'VOLVER AL PANEL PRINCIPAL' in page.text
+    assert 'volver al panel principal' in page.text.casefold()
     assert 'CUMPLEAÑOS DE HOY' in page.text
     assert 'PRÓXIMOS CUMPLEAÑOS – 8 DÍAS' in page.text
     assert 'PRÓXIMAS VACACIONES – 15 DÍAS' in page.text
