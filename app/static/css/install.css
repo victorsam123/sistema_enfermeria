@@ -1,0 +1,15 @@
+/* Instalación de escritorio: estilos locales de la página de acceso. */
+.install-area { margin-top: 20px; padding: 17px 14px 8px; border-top: 1px solid #29394e; text-align: center; }
+.install-area h2 { margin: 0 0 8px; color: #d6e7f8; font-size: 12px; font-weight: 650; }
+.install-area h2 i { margin-right: 6px; color: #83bcf6; }
+.install-area > p { margin: 0 0 12px; color: #9fb3c9; font-size: 11px; line-height: 1.5; }
+.install-action { width: 100%; min-height: 40px; padding: 9px 13px; border: 1px solid #3c6083; border-radius: 8px; background: #1a324d; color: #d6e9fb; cursor: pointer; font-size: 11px; font-weight: 700; letter-spacing: .2px; }
+.install-action:hover { background: #244261; border-color: #6090bb; }
+.install-action:focus-visible { outline: 2px solid #74cff1; outline-offset: 3px; }
+.install-action i { margin-right: 6px; }
+.install-instructions { margin-top: 12px; padding: 12px; text-align: left; border: 1px solid #35475d; border-radius: 8px; background: #0f1c2b; }
+.install-instructions[hidden] { display: none; }
+.install-instructions p { margin: 0 0 9px; color: #b6c7dc; font-size: 11px; line-height: 1.55; }
+.install-instructions p:last-child { margin-bottom: 0; }
+.install-feedback { min-height: 0; margin-top: 9px !important; color: #a9d6c8 !important; }
+@media (max-width: 480px) { .install-area { padding-left: 0; padding-right: 0; } }
