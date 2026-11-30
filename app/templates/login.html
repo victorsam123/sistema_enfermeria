@@ -1,4 +1,8 @@
 {% extends 'base.html' %}
+{% block extra_head %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/install.css') }}">
+  <script src="{{ url_for('static', filename='js/install.js') }}" defer></script>
+{% endblock %}
 {% block body %}
 <main class="login-page">
   <div class="login-top"><a class="institution" href="{{ url_for('auth.login') }}"><span class="brand-mark"><i class="bi bi-plus-lg" aria-hidden="true"></i></span><span>HOSPITAL REGIONAL <strong>CDE</strong></span></a><span class="top-caption">PLATAFORMA ADMINISTRATIVA</span></div>
@@ -20,6 +24,17 @@
       <div class="session-hint"><i class="bi bi-shield-check" aria-hidden="true"></i> Acceso exclusivo para personal autorizado</div>
       <button class="btn btn-primary login-submit" type="submit">INGRESAR AL SISTEMA <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
     </form>
+    <section class="install-area" aria-labelledby="install-title" id="install-area">
+      <h2 id="install-title"><i class="bi bi-display" aria-hidden="true"></i> Acceso rápido desde el escritorio</h2>
+      <p>Abrí el sistema desde un ícono, sin buscar el enlace. Siempre requiere internet e inicio de sesión.</p>
+      <button class="install-action" type="button" id="install-app-button" aria-controls="install-instructions" aria-expanded="false"><i class="bi bi-download" aria-hidden="true"></i> INSTALAR EN MI COMPUTADORA</button>
+      <div class="install-instructions" id="install-instructions" hidden>
+        <p><strong>Chrome:</strong> Abrí el menú de tres puntos y elegí «Instalar página como aplicación» en las opciones de guardar o compartir.</p>
+        <p><strong>Edge:</strong> Abrí el menú de tres puntos, entrá a «Aplicaciones» y elegí «Instalar este sitio como aplicación».</p>
+        <p>Si el navegador no ofrece instalar, podés crear un acceso directo a la página de inicio de sesión desde el escritorio.</p>
+      </div>
+      <p class="install-feedback" id="install-feedback" role="status" aria-live="polite"></p>
+    </section>
     <div class="login-footnote"><span class="small-dot"></span> Entorno de acceso protegido</div>
   </section>
   <footer class="login-footer"><span>Departamento de Enfermería · Hospital Regional de Ciudad del Este</span><span>Gestión institucional</span></footer>

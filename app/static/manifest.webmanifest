@@ -1,0 +1,25 @@
+{
+  "name": "Sistema de Enfermería – Hospital Regional CDE",
+  "short_name": "Enfermería CDE",
+  "description": "Acceso autorizado a la plataforma administrativa del Departamento de Enfermería del Hospital Regional Ciudad del Este.",
+  "id": "/login",
+  "start_url": "/login",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c1322",
+  "theme_color": "#0c1322",
+  "icons": [
+    {
+      "src": "/static/images/enfermeria-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/images/enfermeria-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
